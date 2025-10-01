@@ -1,0 +1,42 @@
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.exe
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.deps.json
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.runtimeconfig.json
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.dll
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.pdb
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.GeneratedMSBuildEditorConfig.editorconfig
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.AssemblyInfoInputs.cache
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.AssemblyInfo.cs
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.csproj.CoreCompileInputs.cache
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.dll
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\refint\Advanced C# 03.dll
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.pdb
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.genruntimeconfig.cache
+E:\ITI Smart Village\C #\Advanced C#\Day 02\Assgnment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\ref\Advanced C# 03.dll
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.exe
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.deps.json
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.runtimeconfig.json
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.dll
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.pdb
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.GeneratedMSBuildEditorConfig.editorconfig
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.AssemblyInfoInputs.cache
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.AssemblyInfo.cs
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.csproj.CoreCompileInputs.cache
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.dll
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\refint\Advanced C# 03.dll
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.pdb
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.genruntimeconfig.cache
+E:\ITI Smart Village\C #\Advanced C#\Day 03\Assignment Solution\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\ref\Advanced C# 03.dll
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.exe
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.deps.json
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.runtimeconfig.json
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.dll
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Advanced C# 03.pdb
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.GeneratedMSBuildEditorConfig.editorconfig
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.AssemblyInfoInputs.cache
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.AssemblyInfo.cs
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.csproj.CoreCompileInputs.cache
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.dll
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\refint\Advanced C# 03.dll
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.pdb
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Advanced C# 03.genruntimeconfig.cache
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\ref\Advanced C# 03.dll

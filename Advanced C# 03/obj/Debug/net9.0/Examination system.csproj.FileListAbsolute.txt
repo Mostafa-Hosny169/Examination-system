@@ -1,0 +1,14 @@
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Examination system.exe
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Examination system.deps.json
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Examination system.runtimeconfig.json
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Examination system.dll
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\bin\Debug\net9.0\Examination system.pdb
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Examination system.GeneratedMSBuildEditorConfig.editorconfig
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Examination system.AssemblyInfoInputs.cache
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Examination system.AssemblyInfo.cs
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Examination system.csproj.CoreCompileInputs.cache
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Examination system.dll
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\refint\Examination system.dll
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Examination system.pdb
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\Examination system.genruntimeconfig.cache
+E:\Courses\Route\Projects\Advanced C# 03 Solution\Advanced C# 03\obj\Debug\net9.0\ref\Examination system.dll
